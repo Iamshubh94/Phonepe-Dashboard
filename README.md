@@ -100,7 +100,7 @@ phonepe-upi-dashboard/
 
 **Shubham Kumar**
 📍 Raipur, Chhattisgarh
-🔗 [LinkedIn](#) | [GitHub](#)
+🔗 [LinkedIn]([#](https://www.linkedin.com/in/shubham-kumar-13a0b9225/)) | [GitHub](#)
 
 ---
 *This project was built as part of a data analytics portfolio to demonstrate skills in SQL, data visualization, and business intelligence using Power BI.*
