@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard for analyzing UPI transaction data on the PhonePe platform, built using SQL for data processing and Power BI for visualization and reporting.
 
-![Dashboard Preview](dashboard-screenshot.png)
+![Dashboard Preview](dashboard_screenshot.png)
 
 ## 📌 Overview
 
